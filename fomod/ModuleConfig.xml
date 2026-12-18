@@ -7,37 +7,18 @@
         <group name="Select Your Game Edition" type="SelectExactlyOne">
           <plugins order="Explicit">
             <plugin name="Skyrim Special Edition / Anniversary Edition">
-              <description>Installs JContainers64.dll for Skyrim SE/AE (1.5.97, 1.6.x, and 1.7.x).</description>
+              <description>Installs JContainers64.dll for Skyrim SE/AE (1.5.97, 1.6.x, and 1.7.x). Requires the official JContainers .pex scripts to be installed separately; JCNG does not include scripts.</description>
               <files>
                 <folder source="SE/SKSE/Plugins" destination="SKSE/Plugins" priority="0"/>
-                <folder source="Scripts" destination="Scripts" priority="0"/>
               </files>
               <typeDescriptor>
                 <type name="Optional"/>
               </typeDescriptor>
             </plugin>
             <plugin name="Skyrim VR">
-              <description>Installs JContainersVR.dll for Skyrim VR.</description>
+              <description>Installs JContainersVR.dll for Skyrim VR. Requires the official JContainers .pex scripts to be installed separately; JCNG does not include scripts.</description>
               <files>
                 <folder source="VR/SKSE/Plugins" destination="SKSE/Plugins" priority="0"/>
-                <folder source="Scripts" destination="Scripts" priority="0"/>
-              </files>
-              <typeDescriptor>
-                <type name="Optional"/>
-              </typeDescriptor>
-            </plugin>
-          </plugins>
-        </group>
-      </optionalFileGroups>
-    </installStep>
-    <installStep name="Script Sources (optional)">
-      <optionalFileGroups order="Explicit">
-        <group name="Papyrus script sources" type="SelectAny">
-          <plugins order="Explicit">
-            <plugin name="Install .psc sources (mod authors only)">
-              <description>Installs the script sources to Source\Scripts. Not needed for normal gameplay.</description>
-              <files>
-                <folder source="ScriptSources" destination="Source/Scripts" priority="0"/>
               </files>
               <typeDescriptor>
                 <type name="Optional"/>
